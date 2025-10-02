@@ -1,0 +1,5 @@
+Tính năng mới: Cho phép người dùng quản lý kế hoạch học tập
+Mô tả: Người dùng có thể thêm, sửa, xóa kế hoạch
+Công nghệ: Git + GitHub
+Lợi ích: Giúp học tập hiệu quả hơn
+Mục tiêu: Thành thạo Git branching
