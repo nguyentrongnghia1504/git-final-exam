@@ -1,3 +1,5 @@
 - Git giúp quản lý phiên bản dễ dàng
 - Git rất hữu ích trong teamwork
 - Ban đầu hơi khó nhưng quen thì rất mạnh mẽ
+- Học Git giúp hiểu về DevOps hơn
+- Thực hành nhiều sẽ thành thạo
