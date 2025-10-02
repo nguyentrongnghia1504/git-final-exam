@@ -1,0 +1,14 @@
+Xin chào, tôi là <nghia>
+Tôi là sinh viên năm 4
+Hiện đang học ngành CNTT
+Sống tại Cà Mau
+Tôi muốn thành thạo Git.
+- Sở thích: Đọc sách, Code, Nghe nhạc
+- Kỹ năng: C++, Python, Git
+
+Kế hoạch học tập:
+- Hoàn thiện kỹ năng lập trình Python.
+- Học thêm về phát triển web.
+- Tham gia các dự án thực tế.
+- Cải thiện kỹ năng tiếng Anh.
+- Nâng cao kiến thức về quản lý dự án.
